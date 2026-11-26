@@ -3,8 +3,7 @@
 Exploratory data analysis of pharmaceutical sales across 8 <Expansion term="ATC">Anatomical Therapeutic Chemical classification system used to categorize active drug ingredients.</Expansion> drug categories using Python, Pandas, and Matplotlib.
 
 ## Project Page URL
-- **GitHub Repository / Project Page:** https://github.com/sakshidhage23/pharma-sales-analysis
-
+https://github.com/sakshidhage23/pharma-sales-analysis
 ---
 
 ## Project Objectives & Questions Answered
